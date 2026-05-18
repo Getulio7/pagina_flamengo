@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--Info para Navegadores-->
+   <meta name="descripition" content="Página sobre o Clube de Regatas do Flamengo">
+   <meta name="author" content="Young Getulio">
+
+   <title>Flamengo - Nação Rubro-Negra</title>
+
+   <style>
+      body{
+         font-family: Arial, sans-serif;
+         margin: 0;
+         background-color: #f4f4f4;
+      }
+
+      header{
+         background-color: #b30000;
+         color: white;
+         padding: 20px;
+         text-align: center;
+      }
+
+      nav ul{
+         list-style: none;
+         padding: 0;
+      }
+
+      nav ul li{
+         display: inline;
+         margin: 10px;
+      }
+
+      nav a{
+         color: white;
+         text-decoration: none;
+         font-weight: bold;
+      }
+
+      main{
+         max-width: 900px;
+         margin: 0 auto;
+         padding: 20px;
+      }
+
+      section{
+         background-color: white;
+         padding: 20px;
+         margin-bottom: 20px;
+         border-radius: 10px;
+      }
+
+      img{
+         width: 100%;
+         max-width: 600px;
+         border-radius: 10px;
+      }
+
+      figure{
+         text-align: center;
+      }
+
+      footer{
+         background-color: black;
+         color: white;
+         text-align: center;
+         padding: 15px;
+      }
+   </style>
+</head>
+
+<body>
+<header>
+   <h1>Clube de Regatas do Flamengo</h1>
+   <p>O maior clube do Brasil!</p>
+   <nav aria-label="Menu principal">
+      <ul>
+         <li><a href="#historia">Historia</a></li>
+         <li><a href="#titulos">Títulos</a></li>
+         <li><a href="#idolos">Ídolos</a></li>
+         <li><a href="#contato">Contato</a></li>
+      </ul> 
+   </nav>
+</header>
+
+<!--Conteudo Principal-->
+<main> 
+  
+<!--Seção História-->
+   <section id="historia">
+      <h2>História do Flamengo</h2>
+
+      <article>
+         <h3>Fundação</h3>
+         <p>O Flamengo foi fundado em 1895, no Rio de Janeiro,
+            inicialmente como um clube de remo.
+         </p>
+         <img src="c:\Users\geslv\Downloads\flamengo-fc-jersey-w0irf13tdo203fif.jpg" 
+         alt="Bandeira do Flamengo"
+         width="300">
+      </article>
+
+      <article>
+         <h3>Torcida</h3>
+         <p>
+            O clube possui uma das maiores torcidas do mundo,
+            conhecido como Nação Rubro-Negra.
+         </p>
+         <img src="https://guiadoboleiro.com.br/wp-content/uploads/2023/04/Ingressos-Flamengo-Nublense-Libertadores-2023-2.jpg"
+          alt="Torcida do Flamengo"
+          width="300">
+      </article>
+   </section>
+
+<!---Seção Títulos-->
+<section id="titulos">
+   <h2>Principais Títulos</h2>
+
+   <ul>
+      <li>Campeonato Brasileiro</li>
+      <li>Copa da Libertadores da América</li>
+      <li>Copa do Brasil</li>
+      <li>Campeonato Carioca</li>
+   </ul>
+
+   <img src="https://eusouflamengo.com.br/wp-content/uploads/2025/12/Trofeus-Flamengo-2025-2.jpg"
+    alt="Taças do Flamengo"
+    width="300">
+</section>
+
+<!--Seção Idolos-->
+<section id="idolos">
+<h2>Grandes Idolos</h2>
+
+<h3>Zico. O melhor jogador que o Flamengo ja teve!</h3>
+
+<img src="https://wallpapercave.com/wp/wp8061626.jpg" 
+alt="Zico"
+width="350">
+</section>
+
+<!--Curiosidade-->
+<section>
+   <h2>Estádio</h2>
+
+   <p>O estádio mais utilizado pelo Flamengo é o Maracanã</p>
+
+   <img src="https://images.adsttc.com/media/images/5295/dbd0/e8e4/4ed1/2600/006e/large_jpg/aerea_maracana_foto_erica_ramalho_IMG_6471.jpg?1385552841" 
+   alt="Estádio do Maracanã visto de fora"
+   width="300">
+</section>
+
+<!--Formulario-->
+<section id="contato">
+   <h2>Contato</h2>
+
+   <form action="">
+
+      <fieldset>
+         <legend>Envie sua mensagem</legend>
+
+         <label for="nome">Nome:</label><br>
+         <input type="text" id="nome" name="nome"> <br><br>
+
+         <label for="email">E-mail:</label><br>
+         <input type="email" id="email" name="email"><br><br>
+
+         <label for="mensagem">Mensagem:</label><br>
+         <textarea name="mensagem" id="mensagem"></textarea><br><br>
+
+         <button type="submit">Enviar</button>
+      </fieldset>
+
+   </form>
+</section>
+
+</main>
+
+<!--Rodape-->
+<footer>
+   <p>&copy; 2026 Desenvolvido por [Young Getulio] <a href="https://www.instagram.com/flamengo/"></a> </p>
+
+   <address>
+      Rio de Janeiro - Brasil
+   </address>
+</footer>
+
+</body>
+</html>
